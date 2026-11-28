@@ -1,0 +1,25 @@
+/* Shared styles for /compare/* pages. */
+  .cmp-hero { padding-top: clamp(40px, 8vw, 88px); }
+  .cmp-hero .lede { max-width: 700px; }
+  .cmp-disclosure { font-size: 13.5px; color: var(--text-tertiary); max-width: 700px; }
+  .cmp-disclosure a, .cmp-more a { color: var(--rust); }
+  .cmp-table-wrap { margin-top: 28px; }
+  .cmp-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  .cmp-table th, .cmp-table td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid var(--hairline); }
+  .cmp-table thead th { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-secondary); }
+  .cmp-table tbody th { font-weight: 700; width: 26%; }
+  .cmp-table td:nth-of-type(1) { background: color-mix(in srgb, var(--rust) 6%, transparent); }
+  .cmp-fine { font-size: 12.5px; color: var(--text-tertiary); margin-top: 12px; }
+  .cmp-fit { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 36px; }
+  .cmp-fit h2 { font-size: 19px; margin: 0 0 8px; }
+  .cmp-more { margin-top: 24px; color: var(--text-secondary); }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  @media (max-width: 720px) {
+    .cmp-fit { grid-template-columns: 1fr; }
+    .cmp-table thead { display: none; }
+    .cmp-table, .cmp-table tbody, .cmp-table tr, .cmp-table th, .cmp-table td { display: block; width: auto; }
+    .cmp-table tr { padding: 12px 0; border-bottom: 1px solid var(--hairline); }
+    .cmp-table th, .cmp-table td { border: 0; padding: 4px 0; }
+    .cmp-table td::before { content: attr(data-label) ': '; font-weight: 700; color: var(--text-secondary); }
+    .cmp-table td:nth-of-type(1) { background: none; }
+  }

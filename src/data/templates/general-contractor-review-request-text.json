@@ -1,0 +1,48 @@
+{
+  "slug": "general-contractor-review-request-text",
+  "trade": "general-contractor",
+  "tradeLabel": "General contractor",
+  "type": "review-request",
+  "typeLabel": "Review request",
+  "title": "General Contractor Review Request Text Templates | Foremann",
+  "description": "Copy-and-paste texts to ask remodel and repair customers for a Google review: finished projects, repairs, reminders and photo requests.",
+  "h1": "Review request text templates for general contractors",
+  "intro": "On a big project, reviews are how the next homeowner decides to trust you. Ask at the final walkthrough, when the work is done and the dust is gone.",
+  "templates": [
+    {
+      "label": "Finished project",
+      "text": "Hi {Name}, thanks for trusting {Business} with your {project}! If you're happy with how it turned out, a quick Google review would really help us: {review link}"
+    },
+    {
+      "label": "Repair",
+      "text": "Hi {Name}, glad we got that fixed. If you have a minute, would you leave us a short review? {review link}"
+    },
+    {
+      "label": "Long project",
+      "text": "Hi {Name}, thanks for your patience through the whole {project}. If we earned it, a review about working with us would mean a lot: {review link}"
+    },
+    {
+      "label": "Reminder (a few days later)",
+      "text": "Hi {Name}, friendly reminder in case you missed it. Reviews help other homeowners find a contractor they can trust: {review link}"
+    },
+    {
+      "label": "Photo request",
+      "text": "Hi {Name}, if you'd like, add a photo of the finished {room} to your review. Real photos help a lot: {review link}"
+    }
+  ],
+  "when": [
+    "At or right after the final walkthrough",
+    "One reminder a few days later, then stop",
+    "Ask for photos of the finished space"
+  ],
+  "faqs": [
+    {
+      "q": "Can I ask for reviews by text?",
+      "a": "Yes, as long as the customer has agreed to get texts from you."
+    },
+    {
+      "q": "Can I only ask my happy customers?",
+      "a": "No. Google doesn't allow asking only happy customers for reviews. Ask everyone, and reply to every review, good or bad."
+    }
+  ]
+}

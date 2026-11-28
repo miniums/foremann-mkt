@@ -1,0 +1,48 @@
+{
+  "trade": "hvac",
+  "tradeLabel": "HVAC",
+  "type": "quote-follow-up",
+  "typeLabel": "Quote follow-up",
+  "title": "HVAC Quote Follow-Up Text Templates | Foremann",
+  "description": "Copy-and-paste follow-up texts for HVAC quotes: system replacements, financing, rebates, seasonal timing and a last check-in.",
+  "h1": "Quote follow-up text templates for HVAC",
+  "intro": "A new furnace or AC is a big decision, and most homeowners get more than one quote. A well-timed follow-up answers their questions before the next company does.",
+  "templates": [
+    {
+      "label": "Day 2 check-in",
+      "text": "Hi {Name}, it's {Your name} with {Business}. Just making sure you got the quote for your {system}. Any questions about the options?"
+    },
+    {
+      "label": "Financing",
+      "text": "Hi {Name}, following up on your quote. If it helps, we offer {financing option}, which would be about {monthly amount} a month."
+    },
+    {
+      "label": "Rebates",
+      "text": "Hi {Name}, quick note: the {system} on your quote may qualify for {rebate}. Happy to help with the paperwork if you go ahead."
+    },
+    {
+      "label": "Before the season",
+      "text": "Hi {Name}, {season} is coming and our schedule fills up fast. Want me to save you a spot the week of {date}?"
+    },
+    {
+      "label": "Last check-in",
+      "text": "Hi {Name}, I'll close out your quote for now so I'm not bugging you. If your system acts up or you're ready later, just reply here."
+    }
+  ],
+  "when": [
+    "2 days after the quote, then about 5 days later, then a last check-in at 2 weeks",
+    "Mention financing or rebates only if you actually offer them",
+    "Stop after 3 texts with no reply"
+  ],
+  "faqs": [
+    {
+      "q": "How many times should I follow up?",
+      "a": "2–3 times, then stop."
+    },
+    {
+      "q": "Should I bring up financing?",
+      "a": "Only if you offer it. For big replacements it often answers the question they were too shy to ask."
+    }
+  ],
+  "slug": "hvac-quote-follow-up-text"
+}

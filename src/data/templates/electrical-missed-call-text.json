@@ -1,0 +1,48 @@
+{
+  "slug": "electrical-missed-call-text",
+  "trade": "electrical",
+  "tradeLabel": "Electrical",
+  "type": "missed-call",
+  "typeLabel": "Missed-call",
+  "title": "Electrical Missed Call Text Templates (Copy & Paste) | Foremann",
+  "description": "Copy-and-paste missed-call text templates for electricians: power outages, safety issues, quotes, after hours and repeat customers.",
+  "h1": "Missed-call text templates for electricians",
+  "intro": "Electricians spend the day in crawl spaces and panels, away from the phone. A quick text tells the caller you'll get back to them, before they call someone else.",
+  "templates": [
+    {
+      "label": "Standard",
+      "text": "Hi, this is {Business}. Sorry we missed your call! What can we help with? Reply here or book a time: {link}"
+    },
+    {
+      "label": "Safety first",
+      "text": "Hi, it's {Business}. Saw your call. If you smell burning or see sparks, turn off the breaker and call 911. Otherwise reply with what's going on and we'll call you back."
+    },
+    {
+      "label": "Power out",
+      "text": "Hi from {Business}! Sorry we missed you. Is the power out in the whole house or just part of it? Reply and we'll get back to you right away."
+    },
+    {
+      "label": "Quote request",
+      "text": "Hi, it's {Business}. Thanks for calling about a quote. What's the project, like a panel upgrade, EV charger or new circuits? A photo helps."
+    },
+    {
+      "label": "After hours",
+      "text": "Thanks for calling {Business}. We're closed for the night, but reply with what's happening and we'll get back to you first thing at {opening time}."
+    }
+  ],
+  "when": [
+    "Within a minute of the missed call",
+    "For anything that sounds unsafe, say to switch off the breaker first",
+    "Ask what kind of job it is so you can quote faster"
+  ],
+  "faqs": [
+    {
+      "q": "Can I send these automatically?",
+      "a": "Yes. Foremann sends the first text for you."
+    },
+    {
+      "q": "Do I need permission to text a caller back?",
+      "a": "Replying to someone who just called you is generally treated as a conversation, but check the rules for your situation."
+    }
+  ]
+}

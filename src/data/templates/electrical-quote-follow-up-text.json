@@ -1,0 +1,48 @@
+{
+  "slug": "electrical-quote-follow-up-text",
+  "trade": "electrical",
+  "tradeLabel": "Electrical",
+  "type": "quote-follow-up",
+  "typeLabel": "Quote follow-up",
+  "title": "Electrical Quote Follow-Up Text Templates | Foremann",
+  "description": "Copy-and-paste follow-up texts for electrical quotes: panel upgrades, EV chargers, permits, scheduling and a last check-in.",
+  "h1": "Quote follow-up text templates for electricians",
+  "intro": "Panel upgrades and EV charger installs are easy to put off. A follow-up that answers the permit and timing questions often gets them booked.",
+  "templates": [
+    {
+      "label": "Day 2 check-in",
+      "text": "Hi {Name}, it's {Your name} with {Business}. Just checking you got the quote for the {job}. Any questions I can answer?"
+    },
+    {
+      "label": "Permit question",
+      "text": "Hi {Name}, following up on your quote. We handle the permit and inspection, so you don't have to deal with the city. Want to get on the schedule?"
+    },
+    {
+      "label": "EV charger",
+      "text": "Hi {Name}, checking in on the EV charger quote. If you're waiting on the car, we can still get the circuit ready so it's done when it arrives."
+    },
+    {
+      "label": "Schedule opening",
+      "text": "Hi {Name}, we have an opening on {date}. Want me to hold it for your {job}?"
+    },
+    {
+      "label": "Last check-in",
+      "text": "Hi {Name}, I'll close out your quote for now so I'm not bugging you. If you want to move ahead later, just reply here."
+    }
+  ],
+  "when": [
+    "2 days after the quote, then about a week later, then a last check-in at 2 weeks",
+    "Answer the permit question before they ask it",
+    "Stop after 3 texts with no reply"
+  ],
+  "faqs": [
+    {
+      "q": "How many times should I follow up?",
+      "a": "2–3 times, then stop."
+    },
+    {
+      "q": "Should I mention permits?",
+      "a": "Yes, if you handle them. \"We take care of the permit\" removes one of the biggest reasons people put off electrical work."
+    }
+  ]
+}

@@ -739,7 +739,7 @@ footer .legal {
   text-transform: uppercase;
   color: var(--text-tertiary);
 }
-footer .foot-links { display: flex; gap: 20px; }
+footer .foot-links { display: flex; flex-wrap: wrap; gap: 10px 20px; }
 footer .foot-links a {
   font-family: var(--font-mono);
   font-size: 11px;

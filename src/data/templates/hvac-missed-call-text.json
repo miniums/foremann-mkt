@@ -1,0 +1,48 @@
+{
+  "trade": "hvac",
+  "tradeLabel": "HVAC",
+  "type": "missed-call",
+  "typeLabel": "Missed-call",
+  "title": "HVAC Missed Call Text Templates (Copy & Paste) | Foremann",
+  "description": "Copy-and-paste missed-call text templates for HVAC companies: no heat, no AC, after hours, tune-ups and repeat customers.",
+  "h1": "Missed-call text templates for HVAC",
+  "intro": "When someone's heat is out, they call the next company on the list within minutes. A text right away keeps them with you.",
+  "templates": [
+    {
+      "label": "Standard",
+      "text": "Hi, this is {Business}. Sorry we missed your call! What's going on with your system? Reply here or book a time: {link}"
+    },
+    {
+      "label": "No heat / no AC",
+      "text": "Hi, it's {Business}. We're on a job but saw your call. Is your system completely down? Reply YES and we'll call you right back."
+    },
+    {
+      "label": "After hours",
+      "text": "Thanks for calling {Business}. We're closed for the night, but reply with what's happening and we'll get back to you first thing at {opening time}. If it's an emergency, reply URGENT."
+    },
+    {
+      "label": "Maintenance or tune-up",
+      "text": "Hi from {Business}! Sorry we missed you. Calling about a tune-up? Pick a time that works: {link}"
+    },
+    {
+      "label": "Repeat customer",
+      "text": "Hi {Name}, it's {Your name} at {Business}. Saw your call, so I'll ring you back within the hour. Anything I should know first?"
+    }
+  ],
+  "when": [
+    "Within a minute of the missed call",
+    "Always include your business name",
+    "Ask one simple question so they reply"
+  ],
+  "faqs": [
+    {
+      "q": "Can I send these automatically?",
+      "a": "Yes. Foremann sends the first text for you."
+    },
+    {
+      "q": "Do I need permission to text a caller back?",
+      "a": "Replying to someone who just called you is generally treated as a conversation, but check the rules for your situation."
+    }
+  ],
+  "slug": "hvac-missed-call-text"
+}

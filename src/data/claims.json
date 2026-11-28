@@ -3,14 +3,15 @@
   "plans": {
     "starter": {
       "bullets": [
-        { "id": "starter.business-number", "text": "One business number", "verify": { "type": "static", "why": "number provisioning is not an entitlement" } },
-        { "id": "starter.ai-replies", "text": "{value} AI replies to incoming texts / month", "verify": { "type": "limit", "key": "aiSuggestionsPerMonth", "equals": 200 } },
-        { "id": "starter.nudges", "text": "Follow-up nudges on quiet conversations (up to {value} / month)", "verify": [
+        { "id": "starter.missed-call-text-back", "text": "Missed-call text-back on your existing number", "verify": { "type": "static", "why": "missed-call text-back + call forwarding are not entitlement flags; verify the feature is live in prod before merging" } },
+        { "id": "starter.results-weekly-summary", "text": "Results screen + Monday summary", "verify": { "type": "feature", "key": "weeklyDigest", "enabled": true } },
+        { "id": "starter.voicemail-ai", "text": "Voicemail transcripts and drafted callbacks", "verify": { "type": "static", "why": "voicemail AI is on every plan within the reply quota; not an entitlement flag" } },
+        { "id": "starter.ai-replies", "text": "{value} AI replies / month", "verify": { "type": "limit", "key": "aiSuggestionsPerMonth", "equals": 200 } },
+        { "id": "starter.nudges", "text": "Up to {value} follow-up nudges / month", "verify": [
           { "type": "limit", "key": "proactiveNudgesPerMonth", "equals": 100 },
           { "type": "feature", "key": "aiFollowUpScanner", "enabled": true }
         ] },
         { "id": "starter.summaries", "text": "AI summaries of client threads, on tap", "verify": { "type": "feature", "key": "aiClientSummary", "enabled": true } },
-        { "id": "starter.voicemail-ai", "text": "Voicemail with transcript, summary and a drafted callback text", "verify": { "type": "static", "why": "voicemail AI is on every plan within the reply quota; not an entitlement flag" } },
         { "id": "starter.inbound-sms", "text": "Unlimited inbound SMS", "verify": { "type": "static", "why": "inbound is not metered; no entitlement field" } },
         { "id": "starter.apps", "text": "iPhone & Android app", "verify": { "type": "static", "why": "store availability" } }
       ]
@@ -18,17 +19,17 @@
     "pro": {
       "bullets": [
         { "id": "pro.everything-in-starter", "text": "Everything in Starter", "verify": { "type": "superset", "of": "starter" } },
-        { "id": "pro.ai-replies", "text": "{value} AI replies to incoming texts / month", "verify": { "type": "limit", "key": "aiSuggestionsPerMonth", "equals": 600 } },
+        { "id": "pro.ai-replies", "text": "{value} AI replies / month", "verify": { "type": "limit", "key": "aiSuggestionsPerMonth", "equals": 600 } },
         { "id": "pro.nudges", "text": "Up to {value} follow-up nudges / month", "verify": { "type": "limit", "key": "proactiveNudgesPerMonth", "equals": 200 } },
-        { "id": "pro.priority-support", "text": "Priority support", "verify": { "type": "static", "why": "a service promise, not an entitlement" } },
-        { "id": "pro.lead-integrations", "text": "Lead-source integrations as they ship", "verify": { "type": "static", "why": "forward-looking; no entitlement" } }
+        { "id": "pro.review-requests", "text": "Review requests", "verify": { "type": "feature", "key": "aiReviewRequests", "enabled": true } },
+        { "id": "pro.priority-support", "text": "Priority support", "verify": { "type": "static", "why": "a service promise, not an entitlement" } }
       ]
     }
   },
   "prose": [
     {
       "id": "prose.review-requests-pro",
-      "says": "FAQ: the AI drafts review requests \"on Pro\" (not Starter).",
+      "says": "Features card + FAQ: review requests (Google review link + one reminder after \"Job done\") are Pro, not Starter.",
       "verify": [
         { "type": "feature", "plan": "pro", "key": "aiReviewRequests", "enabled": true },
         { "type": "feature", "plan": "starter", "key": "aiReviewRequests", "enabled": false }
@@ -36,10 +37,18 @@
     },
     {
       "id": "prose.followups-every-plan",
-      "says": "FAQ/pricing: AI-drafted follow-ups are available on Starter as well as Pro.",
+      "says": "Features/how-it-works: follow-up nudges on quiet quotes are available on Starter as well as Pro.",
       "verify": [
         { "type": "feature", "plan": "starter", "key": "aiFollowUpScanner", "enabled": true },
         { "type": "feature", "plan": "pro", "key": "aiFollowUpScanner", "enabled": true }
+      ]
+    },
+    {
+      "id": "prose.weekly-summary-every-plan",
+      "says": "Getting started / features: the Monday summary is on every plan, Starter included.",
+      "verify": [
+        { "type": "feature", "plan": "starter", "key": "weeklyDigest", "enabled": true },
+        { "type": "feature", "plan": "pro", "key": "weeklyDigest", "enabled": true }
       ]
     }
   ]

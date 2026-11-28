@@ -1,0 +1,52 @@
+{
+  "trade": "roofing",
+  "tradeLabel": "Roofing",
+  "type": "missed-call",
+  "typeLabel": "Missed-call",
+  "title": "Roofing Missed Call Text Templates (Copy & Paste) | Foremann",
+  "description": "Copy-and-paste missed-call text templates for roofers: leaks, storm damage, estimates, after hours and repeat customers.",
+  "h1": "Missed-call text templates for roofers",
+  "intro": "Roofers miss calls because they're on a roof. After a storm, homeowners call down the list until someone answers. A quick text keeps them from moving on.",
+  "templates": [
+    {
+      "label": "Standard",
+      "text": "Hi, this is {Business}. Sorry we missed your call! We're up on a roof right now. What can we help with? Reply here or book an estimate: {link}"
+    },
+    {
+      "label": "Active leak",
+      "text": "Hi, it's {Business}. Saw your call. Is water coming in right now? Reply YES and we'll call you back as soon as we're off the roof."
+    },
+    {
+      "label": "Storm damage",
+      "text": "Hi from {Business}! Sorry we missed you. If this is about storm damage, reply with a photo if you can safely take one and we'll get you on the inspection list."
+    },
+    {
+      "label": "Estimate request",
+      "text": "Hi, it's {Business}. Thanks for calling about an estimate. What's the address, and is it a repair or a full replacement?"
+    },
+    {
+      "label": "After hours",
+      "text": "Thanks for calling {Business}. We're done for the day, but reply with what's going on and we'll get back to you first thing at {opening time}."
+    },
+    {
+      "label": "Repeat customer",
+      "text": "Hi {Name}, it's {Your name} at {Business}. Saw your call, so I'll ring you back as soon as I'm off the roof. Anything I should know first?"
+    }
+  ],
+  "when": [
+    "Within a minute of the missed call",
+    "Ask for the address and whether it's a repair or replacement",
+    "After storms, ask for a photo, but only if they can take it safely"
+  ],
+  "faqs": [
+    {
+      "q": "Can I send these automatically?",
+      "a": "Yes. Foremann sends the first text for you."
+    },
+    {
+      "q": "Do I need permission to text a caller back?",
+      "a": "Replying to someone who just called you is generally treated as a conversation, but check the rules for your situation."
+    }
+  ],
+  "slug": "roofing-missed-call-text"
+}

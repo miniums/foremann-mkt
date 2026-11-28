@@ -1,0 +1,23 @@
+---
+// Shared bottom-of-page call to action for the tools, templates and comparison
+// pages. `extra` adds one line under the fine print (e.g. the Podium switch note).
+import StoreLinks from './StoreLinks.astro';
+interface Props { extra?: string }
+const { extra } = Astro.props;
+---
+<section class="big-cta" id="get">
+  <div class="wrap">
+    <h2 class="display">Catch every missed call. Follow up until it's booked.</h2>
+    <div class="ctas">
+      <a href="https://app.foremann.app/signup?plan=starter" class="btn btn-primary" data-track="get_started">Get started</a>
+    </div>
+    <StoreLinks align="center" />
+    <p class="cta-fine">From $49/mo · 30-day money-back guarantee</p>
+    {extra && <p class="cta-extra">{extra}</p>}
+  </div>
+</section>
+
+<style>
+  .cta-fine { margin: 18px 0 0; font-family: var(--font-mono); font-size: 12.5px; color: var(--text-tertiary); }
+  .cta-extra { margin: 10px 0 0; color: var(--text-secondary); }
+</style>

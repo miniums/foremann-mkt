@@ -1,0 +1,69 @@
+---
+// Comparison rules: facts we can source and date, "prices as of", no competitor
+// logos, say where they're the better fit. Recheck prices before publishing and
+// every quarter. Sources: the "Foremann marketing pages" spec doc (checked Nov 2026).
+import Layout from '../../layouts/Layout.astro';
+import Nav from '../../components/Nav.astro';
+import Footer from '../../components/Footer.astro';
+import CtaBlock from '../../components/CtaBlock.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import '../../styles/compare.css';
+
+const AS_OF = 'Nov 2026';
+const rows = [
+  ['Starting price', '$49/mo', '$399/mo (Core), plus carrier fees *'],
+  ['Contract', 'Month to month, 30-day money-back guarantee', 'Usually annual; monthly in some markets *'],
+  ['Phone line', 'Included; keep your number', 'Podium Phones is an add-on, about $30 per user/mo *'],
+  ['Missed-call text-back', 'Included', 'Yes, with the Phones add-on'],
+  ['AI replies', 'Drafts in your voice; you approve each one', 'AI Employee replies for you automatically; add-on, priced on a demo *'],
+  ['Following up quiet leads', 'Nudges you and drafts the check-in', 'AI Employee follows up automatically (add-on)'],
+  ['Review requests', 'Pro ($99/mo)', 'Included'],
+  ['Payments, web chat, text marketing', 'Not included', 'Included or available'],
+  ['Best for', 'Solo owners and small crews in the trades', 'Multi-staff, multi-location businesses'],
+];
+const faqs = [
+  { q: 'Can I switch from Podium?', a: 'Yes. Check your Podium contract end date first.' },
+  { q: 'Do I lose my number?', a: 'No. You keep the number on your truck, website and Google listing.' },
+];
+---
+<Layout
+  title="Foremann vs Podium for Small Contractors | Foremann"
+  description="Foremann vs Podium for owner-operators in the trades: price, contract, missed-call text-back, AI replies and who each fits. Prices dated."
+>
+  <Nav />
+  <section class="cmp-hero">
+    <div class="wrap">
+      <div class="eyebrow">Compare</div>
+      <h1 class="heading-xl">Foremann vs Podium: which fits a small contractor?</h1>
+      <p class="lede">Podium is built for busy local businesses with front-desk staff. Foremann is built for owner-operators who run the business from their truck.</p>
+      <p class="cmp-disclosure">Foremann wrote this comparison. We've tried to be fair and date every price. If something's out of date, tell us at <a href="mailto:hi@foremann.app">hi@foremann.app</a>.</p>
+
+      <div class="cmp-table-wrap">
+        <table class="cmp-table">
+          <thead><tr><th scope="col"><span class="sr-only">Feature</span></th><th scope="col">Foremann</th><th scope="col">Podium</th></tr></thead>
+          <tbody>
+            {rows.map(([k, f, p]) => (
+              <tr><th scope="row">{k}</th><td data-label="Foremann">{f}</td><td data-label="Podium">{p}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="cmp-fine">* From Podium's website and third-party reviews of its pricing, as of {AS_OF}. Podium doesn't publish every price.</p>
+
+      <div class="cmp-fit">
+        <div class="card">
+          <h2>When Podium may be the better choice</h2>
+          <p>You have several locations or front-desk staff, you want AI to answer and follow up for you without approving each message, or you need payments, web chat and text marketing in one place.</p>
+        </div>
+        <div class="card">
+          <h2>When Foremann is the better choice</h2>
+          <p>You answer your own phone, you're on jobs all day, and you want missed calls caught and quotes followed up for $49–99 a month.</p>
+        </div>
+      </div>
+      <p class="cmp-more">Looking at other options? See <a href="/compare/podium-alternatives">Podium alternatives for small contractors</a>.</p>
+    </div>
+  </section>
+  <FaqSection faqs={faqs} />
+  <CtaBlock extra="Switching from Podium? We'll help you set up forwarding." />
+  <Footer />
+</Layout>

@@ -1,0 +1,48 @@
+{
+  "slug": "painting-review-request-text",
+  "trade": "painting",
+  "tradeLabel": "Painting",
+  "type": "review-request",
+  "typeLabel": "Review request",
+  "title": "Painting Review Request Text Templates | Foremann",
+  "description": "Copy-and-paste texts to ask painting customers for a Google review: interior, exterior, cabinets, reminders and photo requests.",
+  "h1": "Review request text templates for painters",
+  "intro": "Fresh paint is easy to love. Ask right after the final walkthrough, and ask for a photo: before-and-after pictures sell painting jobs.",
+  "templates": [
+    {
+      "label": "Interior",
+      "text": "Hi {Name}, thanks for choosing {Business}! Hope you love the new colors. If you have a minute, a quick review would really help us: {review link}"
+    },
+    {
+      "label": "Exterior",
+      "text": "Hi {Name}, your house looks great! If you're happy with the job, would you leave us a short review? {review link}"
+    },
+    {
+      "label": "Cabinets or detail work",
+      "text": "Hi {Name}, hope you're enjoying the {cabinets/trim}. If the detail work was what you hoped for, a review would mean a lot: {review link}"
+    },
+    {
+      "label": "Reminder (a few days later)",
+      "text": "Hi {Name}, friendly reminder in case you missed it. A quick review helps a small crew like ours: {review link}"
+    },
+    {
+      "label": "Photo request",
+      "text": "Hi {Name}, if you'd like, add a before-and-after photo to your review. People love seeing the change: {review link}"
+    }
+  ],
+  "when": [
+    "After the final walkthrough",
+    "One reminder a few days later, then stop",
+    "Ask for before-and-after photos"
+  ],
+  "faqs": [
+    {
+      "q": "Can I ask for reviews by text?",
+      "a": "Yes, as long as the customer has agreed to get texts from you."
+    },
+    {
+      "q": "Can I only ask my happy customers?",
+      "a": "No. Google doesn't allow asking only happy customers for reviews. Ask everyone, and reply to every review, good or bad."
+    }
+  ]
+}

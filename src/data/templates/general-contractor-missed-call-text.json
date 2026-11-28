@@ -1,0 +1,48 @@
+{
+  "slug": "general-contractor-missed-call-text",
+  "trade": "general-contractor",
+  "tradeLabel": "General contractor",
+  "type": "missed-call",
+  "typeLabel": "Missed-call",
+  "title": "General Contractor Missed Call Text Templates (Copy & Paste) | Foremann",
+  "description": "Copy-and-paste missed-call text templates for general contractors: remodels, repairs, estimates, after hours and repeat customers.",
+  "h1": "Missed-call text templates for general contractors",
+  "intro": "Remodel leads are worth a lot, and homeowners call several contractors. A text right away shows you're organized before you've even met.",
+  "templates": [
+    {
+      "label": "Standard",
+      "text": "Hi, this is {Business}. Sorry we missed your call! We're on a job site. What's the project? Reply here or book a time: {link}"
+    },
+    {
+      "label": "Remodel inquiry",
+      "text": "Hi, it's {Business}. Thanks for calling about a project! Is it a kitchen, bath, addition or something else? A few photos help us prepare."
+    },
+    {
+      "label": "Repair",
+      "text": "Hi from {Business}! Saw your call. Is this a repair that can't wait? Reply with what's going on and we'll call you back today."
+    },
+    {
+      "label": "Estimate scheduling",
+      "text": "Hi, it's {Business}. Sorry we missed you. We're scheduling walkthroughs for {timeframe}. What day works for you?"
+    },
+    {
+      "label": "After hours",
+      "text": "Thanks for calling {Business}. We're done for the day, but reply with a few details about your project and we'll get back to you tomorrow."
+    }
+  ],
+  "when": [
+    "Within a minute of the missed call",
+    "Ask what kind of project it is",
+    "Ask for photos so the walkthrough is faster"
+  ],
+  "faqs": [
+    {
+      "q": "Can I send these automatically?",
+      "a": "Yes. Foremann sends the first text for you."
+    },
+    {
+      "q": "Do I need permission to text a caller back?",
+      "a": "Replying to someone who just called you is generally treated as a conversation, but check the rules for your situation."
+    }
+  ]
+}

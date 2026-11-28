@@ -1,0 +1,48 @@
+{
+  "slug": "roofing-review-request-text",
+  "trade": "roofing",
+  "tradeLabel": "Roofing",
+  "type": "review-request",
+  "typeLabel": "Review request",
+  "title": "Roofing Review Request Text Templates | Foremann",
+  "description": "Copy-and-paste texts to ask roofing customers for a Google review: repairs, full replacements, storm work, reminders and referrals.",
+  "h1": "Review request text templates for roofers",
+  "intro": "Homeowners are nervous about choosing a roofer, so reviews carry a lot of weight. Ask after the final cleanup, when the yard's clear and the job looks good.",
+  "templates": [
+    {
+      "label": "Repair",
+      "text": "Hi {Name}, thanks for trusting {Business} with your roof repair. If you have a minute, a quick Google review would really help us: {review link}"
+    },
+    {
+      "label": "Full replacement",
+      "text": "Hi {Name}, your new roof is done! If you're happy with the work and the cleanup, would you leave us a short review? {review link}"
+    },
+    {
+      "label": "Storm work",
+      "text": "Hi {Name}, glad we could get your roof fixed after the storm. Reviews help other homeowners find a roofer they can trust: {review link}"
+    },
+    {
+      "label": "Reminder (a few days later)",
+      "text": "Hi {Name}, friendly reminder in case you missed it. A quick review means a lot to a small crew like ours: {review link}"
+    },
+    {
+      "label": "Photo request",
+      "text": "Hi {Name}, if you'd like, add a photo of the finished roof to your review. Homeowners love seeing real work: {review link}"
+    }
+  ],
+  "when": [
+    "After the final cleanup and walkthrough",
+    "One reminder a few days later, then stop",
+    "Ask for a photo on replacements; finished roofs sell themselves"
+  ],
+  "faqs": [
+    {
+      "q": "Can I ask for reviews by text?",
+      "a": "Yes, as long as the customer has agreed to get texts from you."
+    },
+    {
+      "q": "Can I only ask my happy customers?",
+      "a": "No. Google doesn't allow asking only happy customers for reviews. Ask everyone, and reply to every review, good or bad."
+    }
+  ]
+}
