@@ -1,0 +1,202 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Nav from '../../components/Nav.astro';
+import Footer from '../../components/Footer.astro';
+import CtaBlock from '../../components/CtaBlock.astro';
+import FaqSection from '../../components/FaqSection.astro';
+
+// Default average job value per trade. PROPOSED values (from the ticket-size
+// research in docs/PRICING_AUDIT.md where it has one) — confirm before launch.
+const TRADES = [
+  { id: 'plumbing', label: 'Plumbing', job: 400 },
+  { id: 'hvac', label: 'HVAC', job: 450 },
+  { id: 'electrical', label: 'Electrical', job: 275 },
+  { id: 'roofing', label: 'Roofing', job: 900 },
+  { id: 'landscaping', label: 'Landscaping', job: 250 },
+  { id: 'painting', label: 'Painting', job: 1000 },
+  { id: 'general', label: 'General contracting', job: 2000 },
+  { id: 'other', label: 'Other', job: 400 },
+];
+
+// key = URL parameter name, so a filled-in link can be texted to a prospect.
+const INPUTS = [
+  { key: 'calls', label: 'Missed calls per week', def: 5, min: 0, max: 50, step: 1, help: "Calls you don't answer while on a job, driving or after hours" },
+  { key: 'job', label: 'Average job value ($)', def: 400, min: 50, max: 20000, step: 50, help: 'What a typical job is worth to you' },
+  { key: 'nocb', label: "Callers who don't call back (%)", def: 50, min: 0, max: 100, step: 1, help: 'Most people try the next business instead of leaving a voicemail' },
+  { key: 'book', label: "Callers who'd book if you reached them (%)", def: 30, min: 0, max: 100, step: 1, help: 'Your usual close rate on new calls' },
+];
+
+const faqs = [
+  { q: 'How many calls do contractors miss?', a: "It varies a lot by trade and season. The best number is your own: count the calls you don't pick up for one week using your phone's call log." },
+  { q: 'Does texting back really help?', a: 'A caller who gets a text right away has a reason to wait for you instead of calling the next business on the list.' },
+  { q: 'Do I need to change my number?', a: 'No. Foremann works with the number you already have.' },
+];
+---
+<Layout
+  title="Missed Call Cost Calculator for Contractors | Foremann"
+  description="See how much revenue missed calls cost your business each month. Free, takes 30 seconds, no sign-up."
+>
+  <Nav />
+
+  <section class="tool-hero">
+    <div class="wrap">
+      <div class="eyebrow">Free tool</div>
+      <h1 class="heading-xl">How much are missed calls costing you?</h1>
+      <p class="lede">Every call you can't pick up is a customer deciding whether to wait for you or call the next contractor. Plug in your numbers to see what that's worth.</p>
+
+      <div class="calc">
+        <form class="calc-inputs" id="calc" onsubmit="return false">
+          <label class="calc-field">
+            <span class="calc-label">Your trade</span>
+            <select id="trade" name="trade">
+              {TRADES.map((t) => <option value={t.id} data-job={t.job}>{t.label}</option>)}
+            </select>
+            <span class="calc-help">Sets a typical job value. Change it below to match yours.</span>
+          </label>
+
+          {INPUTS.map((i) => (
+            <div class="calc-field">
+              <label class="calc-label" for={`${i.key}-n`}>{i.label}</label>
+              <div class="calc-pair">
+                <input type="range" id={`${i.key}-r`} data-key={i.key} min={i.min} max={i.max} step={i.step} value={i.def} aria-label={i.label} />
+                <input type="number" id={`${i.key}-n`} data-key={i.key} min={i.min} max={i.max} step={i.step} value={i.def} inputmode="numeric" />
+              </div>
+              <span class="calc-help">{i.help}</span>
+            </div>
+          ))}
+        </form>
+
+        <div class="calc-result card" aria-live="polite">
+          <p class="calc-big">About <strong id="r-month">$1,300</strong> a month in jobs you never got a shot at.</p>
+          <p class="calc-line">That's about <strong id="r-year">$15,600</strong> a year, or about <strong id="r-jobs">3 jobs</strong> a month.</p>
+          <p class="calc-line" id="r-payback">Foremann costs $49/mo. Save one $400 job and it pays for itself for 8 months.</p>
+          <a href="https://app.foremann.app/signup?plan=starter" class="btn btn-primary" data-track="get_started">Get started</a>
+          <p class="calc-cta-line">Catch every missed call. Follow up until it's booked.</p>
+          <p class="calc-fine">Estimate based on the numbers you entered. Your results will vary.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">How Foremann helps</div>
+        <h2 class="heading-xl">Turn missed calls into booked jobs.</h2>
+      </div>
+      <ul class="helps">
+        <li>Texts back every missed caller in seconds.</li>
+        <li>Drafts your replies in your voice.</li>
+        <li>Nudges you when a quote goes quiet.</li>
+      </ul>
+      <p class="related">Need the words? See <a href="/templates/hvac-missed-call-text">HVAC missed-call texts</a> and <a href="/templates/plumbing-missed-call-text">plumbing missed-call texts</a>.</p>
+    </div>
+  </section>
+
+  <FaqSection faqs={faqs} />
+  <CtaBlock />
+  <Footer />
+</Layout>
+
+<script is:inline>
+  (function () {
+    var KEYS = ['calls', 'job', 'nocb', 'book'];
+    var PRICE = 49;
+    var vals = {};
+    var tracked = false;
+    var trade = document.getElementById('trade');
+
+    function clamp(key, v) {
+      var el = document.getElementById(key + '-n');
+      var n = Number(v);
+      if (!isFinite(n)) n = Number(el.defaultValue);
+      return Math.min(Number(el.max), Math.max(Number(el.min), n));
+    }
+    function money(n) { return '$' + Math.round(n).toLocaleString('en-US'); }
+    function round100(n) { return Math.round(n / 100) * 100; }
+
+    function set(key, v) {
+      vals[key] = clamp(key, v);
+      document.getElementById(key + '-r').value = vals[key];
+      document.getElementById(key + '-n').value = vals[key];
+    }
+
+    function render() {
+      var jobsPerMonth = vals.calls * 4.33 * (vals.nocb / 100) * (vals.book / 100);
+      var month = jobsPerMonth * vals.job;
+      var jobsRounded = Math.round(jobsPerMonth);
+      document.getElementById('r-month').textContent = money(round100(month));
+      document.getElementById('r-year').textContent = money(round100(month * 12));
+      document.getElementById('r-jobs').textContent = jobsRounded === 1 ? '1 job' : jobsRounded + ' jobs';
+      var months = Math.floor(vals.job / PRICE);
+      document.getElementById('r-payback').textContent =
+        'Foremann costs $' + PRICE + '/mo. Save one ' + money(vals.job) + ' job and it pays for itself for ' +
+        months + (months === 1 ? ' month.' : ' months.');
+      // Keep the inputs in the URL so a filled-in link can be texted to a prospect.
+      var q = new URLSearchParams();
+      q.set('trade', trade.value);
+      KEYS.forEach(function (k) { q.set(k, vals[k]); });
+      history.replaceState(null, '', location.pathname + '?' + q.toString());
+    }
+
+    function changed() {
+      if (!tracked) { tracked = true; if (window.fmTrack) window.fmTrack('calculated', { trade: trade.value }); }
+      render();
+    }
+
+    // Initial values: URL first, then defaults.
+    var params = new URLSearchParams(location.search);
+    var t = params.get('trade');
+    if (t && trade.querySelector('option[value="' + CSS.escape(t) + '"]')) trade.value = t;
+    KEYS.forEach(function (k) {
+      var fromUrl = params.get(k);
+      set(k, fromUrl !== null ? fromUrl : document.getElementById(k + '-n').defaultValue);
+    });
+    render();
+
+    KEYS.forEach(function (k) {
+      ['r', 'n'].forEach(function (suffix) {
+        document.getElementById(k + '-' + suffix).addEventListener('input', function (e) {
+          if (suffix === 'n' && e.target.value === '') return; // let people clear the box while typing
+          set(k, e.target.value);
+          changed();
+        });
+      });
+    });
+    trade.addEventListener('change', function () {
+      set('job', trade.selectedOptions[0].getAttribute('data-job'));
+      changed();
+    });
+  })();
+</script>
+
+<style>
+  .tool-hero { padding-top: clamp(40px, 8vw, 88px); }
+  .tool-hero .lede { max-width: 640px; }
+  .calc { display: grid; grid-template-columns: 1.1fr 1fr; gap: 32px; margin-top: 36px; align-items: start; }
+  .calc-inputs { display: flex; flex-direction: column; gap: 22px; }
+  .calc-field { display: flex; flex-direction: column; gap: 8px; }
+  .calc-label { font-weight: 700; font-size: 15px; }
+  .calc-help { font-size: 13.5px; color: var(--text-secondary); }
+  .calc-pair { display: flex; gap: 14px; align-items: center; }
+  .calc-pair input[type='range'] { flex: 1; min-width: 0; accent-color: var(--rust); }
+  .calc-pair input[type='number'], .calc-field select {
+    font: inherit; font-size: 16px; padding: 8px 10px; border-radius: 10px;
+    border: 1px solid var(--hairline); background: var(--surface); color: var(--text-primary);
+  }
+  .calc-pair input[type='number'] { width: 96px; }
+  .calc-result { position: sticky; top: 96px; display: flex; flex-direction: column; gap: 12px; }
+  .calc-big { font-size: clamp(22px, 3vw, 28px); line-height: 1.25; margin: 0; }
+  .calc-big strong { color: var(--rust); }
+  .calc-line { margin: 0; color: var(--text-secondary); }
+  .calc-result .btn { align-self: flex-start; margin-top: 8px; }
+  .calc-cta-line { margin: 0; font-weight: 600; }
+  .calc-fine { margin: 0; font-size: 12.5px; color: var(--text-tertiary); }
+  .helps { margin: 0; padding-left: 20px; display: grid; gap: 8px; font-size: 17px; }
+  .related { margin-top: 24px; color: var(--text-secondary); }
+  .related a { color: var(--rust); }
+  @media (max-width: 820px) {
+    .calc { grid-template-columns: 1fr; }
+    .calc-result { position: static; }
+  }
+</style>

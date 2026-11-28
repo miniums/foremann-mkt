@@ -1,0 +1,52 @@
+{
+  "trade": "plumbing",
+  "tradeLabel": "Plumbing",
+  "type": "missed-call",
+  "typeLabel": "Missed-call",
+  "title": "Plumbing Missed Call Text Templates (Copy & Paste) | Foremann",
+  "description": "Copy-and-paste missed-call text templates for plumbers: leaks, clogs, water heaters, after hours and repeat customers.",
+  "h1": "Missed-call text templates for plumbers",
+  "intro": "Someone with water on the floor isn't waiting for a callback. They're dialing the next plumber. A text in the first minute buys you time to finish the job you're on.",
+  "templates": [
+    {
+      "label": "Standard",
+      "text": "Hi, this is {Business}. Sorry we missed your call! What's going on? Reply here with the problem, or book a time: {link}"
+    },
+    {
+      "label": "Active leak",
+      "text": "Hi, it's {Business}. We're on a job but saw your call. If water is leaking, shut off the main valve if you can. Reply LEAK and we'll call you right back."
+    },
+    {
+      "label": "Clog or slow drain",
+      "text": "Hi from {Business}! Sorry we missed you. Is it a slow drain or fully backed up? Reply with which fixture and we'll get you on the schedule."
+    },
+    {
+      "label": "Water heater",
+      "text": "Hi, it's {Business}. Saw your call. Is your water heater leaking or just not heating? A photo of the label helps us bring the right parts."
+    },
+    {
+      "label": "After hours",
+      "text": "Thanks for calling {Business}. We're closed for the night, but reply with what's happening and we'll get back to you first thing at {opening time}. If water is actively leaking, reply URGENT."
+    },
+    {
+      "label": "Repeat customer",
+      "text": "Hi {Name}, it's {Your name} at {Business}. Saw your call, so I'll ring you back within the hour. What's going on?"
+    }
+  ],
+  "when": [
+    "Within a minute of the missed call",
+    "Ask what the problem is, so you can show up with the right parts",
+    "For leaks, tell them where the shut-off is before anything else"
+  ],
+  "faqs": [
+    {
+      "q": "Can I send these automatically?",
+      "a": "Yes. Foremann sends the first text for you."
+    },
+    {
+      "q": "Should I ask for a photo?",
+      "a": "For water heaters and fixtures, yes. A photo of the label or the problem helps you bring the right parts on the first trip."
+    }
+  ],
+  "slug": "plumbing-missed-call-text"
+}

@@ -1,0 +1,48 @@
+{
+  "trade": "plumbing",
+  "tradeLabel": "Plumbing",
+  "type": "quote-follow-up",
+  "typeLabel": "Quote follow-up",
+  "title": "Plumbing Quote Follow-Up Text Templates | Foremann",
+  "description": "Copy-and-paste follow-up texts for plumbing quotes: repipes, water heater replacements, price questions and a last check-in.",
+  "h1": "Quote follow-up text templates for plumbers",
+  "intro": "Bigger plumbing jobs like a repipe or a new water heater rarely get booked on the spot. A short follow-up keeps your quote in front of them while they decide.",
+  "templates": [
+    {
+      "label": "Day 2 check-in",
+      "text": "Hi {Name}, it's {Your name} with {Business}. Just checking you got the quote for the {job}. Any questions I can answer?"
+    },
+    {
+      "label": "Water heater decision",
+      "text": "Hi {Name}, following up on the water heater quote. Happy to explain the difference between the {option A} and {option B} if that helps you decide."
+    },
+    {
+      "label": "Schedule opening",
+      "text": "Hi {Name}, we had a job move and have an opening on {date}. Want me to hold it for your {job}?"
+    },
+    {
+      "label": "Price question",
+      "text": "Hi {Name}, if the quote was more than you expected, let me know. There may be a way to phase the work or use a different part. No pressure."
+    },
+    {
+      "label": "Last check-in",
+      "text": "Hi {Name}, I'll close out your quote for now so I'm not bugging you. If anything changes, just reply here and we'll pick it back up."
+    }
+  ],
+  "when": [
+    "2 days after the quote, then about a week later, then a last check-in at 2 weeks",
+    "Send the schedule-opening text whenever you genuinely have one",
+    "Stop after 3 texts with no reply"
+  ],
+  "faqs": [
+    {
+      "q": "How many times should I follow up?",
+      "a": "2–3 times, then stop."
+    },
+    {
+      "q": "What if they went with someone else?",
+      "a": "Thank them and leave the door open. People remember the plumber who was polite about it."
+    }
+  ],
+  "slug": "plumbing-quote-follow-up-text"
+}

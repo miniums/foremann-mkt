@@ -79,5 +79,21 @@ const imageUrl = new URL(image, Astro.site).href;
   </head>
   <body>
     <slot />
+    {/* Vercel Web Analytics (page views + custom events). The script only exists
+        on Vercel deployments with Web Analytics enabled for the project; locally
+        and before it's enabled, the queue below just collects and does nothing.
+        window.fmTrack(name, data) is the one helper pages use for custom events.
+        Any element with data-track="<event>" sends that event when clicked. */}
+    <script is:inline>
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+      window.fmTrack = function (name, data) {
+        try { window.va('event', { name: name, data: data || {} }); } catch (e) { /* never break the page */ }
+      };
+      document.addEventListener('click', function (e) {
+        var el = e.target && e.target.closest ? e.target.closest('[data-track]') : null;
+        if (el) window.fmTrack(el.getAttribute('data-track'), { page: location.pathname });
+      });
+    </script>
+    <script is:inline defer src="/_vercel/insights/script.js"></script>
   </body>
 </html>

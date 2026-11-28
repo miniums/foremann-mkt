@@ -1,0 +1,118 @@
+---
+// One layout, many pages. Each page is one JSON file in src/data/templates/ —
+// adding a page needs no code. Write each page for its own trade: near-duplicate
+// pages rank poorly.
+import Layout from '../../layouts/Layout.astro';
+import Nav from '../../components/Nav.astro';
+import Footer from '../../components/Footer.astro';
+import CtaBlock from '../../components/CtaBlock.astro';
+import FaqSection from '../../components/FaqSection.astro';
+
+const files = import.meta.glob('../../data/templates/*.json', { eager: true });
+const all = Object.values(files).map((m: any) => m.default ?? m);
+
+export function getStaticPaths() {
+  const files = import.meta.glob('../../data/templates/*.json', { eager: true });
+  return Object.values(files).map((m: any) => {
+    const page = m.default ?? m;
+    return { params: { slug: page.slug }, props: { page } };
+  });
+}
+
+const { page } = Astro.props;
+const related = all.filter((p) => p.trade === page.trade && p.slug !== page.slug);
+
+// Upsell is per template type: only the missed-call text goes out automatically;
+// follow-ups are drafts you send.
+const UPSELL = {
+  'missed-call': 'Foremann sends the first one automatically and drafts the rest in your voice.',
+  'quote-follow-up': 'Foremann nudges you when a quote goes quiet and drafts the check-in in your voice. You tap send.',
+};
+
+// Split "Hi {Name}, ..." into text and {placeholder} parts for highlighting.
+const parts = (text: string) => text.split(/(\{[^}]+\})/g).filter(Boolean);
+---
+<Layout title={page.title} description={page.description}>
+  <Nav />
+
+  <section class="tpl-hero">
+    <div class="wrap">
+      <div class="eyebrow">{page.tradeLabel} · Text templates</div>
+      <h1 class="heading-xl">{page.h1}</h1>
+      <p class="lede">{page.intro}</p>
+
+      <div class="tpl-grid">
+        {page.templates.map((t, idx) => (
+          <div class="card tpl-card">
+            <div class="tpl-head">
+              <span class="tpl-label">{t.label}</span>
+              <button type="button" class="tpl-copy" data-copy={`tpl-${idx}`}>Copy</button>
+            </div>
+            <p class="tpl-text" id={`tpl-${idx}`}>
+              {parts(t.text).map((p) => (p.startsWith('{') ? <mark>{p}</mark> : p))}
+            </p>
+          </div>
+        ))}
+      </div>
+
+      <div class="tpl-when">
+        <h2>When to send it</h2>
+        <ul>{page.when.map((w) => <li>{w}</li>)}</ul>
+      </div>
+
+      <div class="tpl-upsell card">
+        <p>{UPSELL[page.type]}</p>
+        <a href="https://app.foremann.app/signup?plan=starter" class="btn btn-primary" data-track="get_started">Get started</a>
+      </div>
+
+      <div class="tpl-related">
+        <h2>More {page.tradeLabel} templates and tools</h2>
+        <ul>
+          {related.map((r) => <li><a href={`/templates/${r.slug}`}>{r.h1}</a></li>)}
+          <li><a href="/tools/missed-call-calculator">Missed-call cost calculator</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <FaqSection faqs={page.faqs} />
+  <CtaBlock />
+  <Footer />
+</Layout>
+
+<script is:inline>
+  document.addEventListener('click', function (e) {
+    var btn = e.target && e.target.closest ? e.target.closest('.tpl-copy') : null;
+    if (!btn) return;
+    var text = document.getElementById(btn.getAttribute('data-copy')).textContent;
+    var done = function () {
+      btn.textContent = 'Copied';
+      setTimeout(function () { btn.textContent = 'Copy'; }, 1500);
+      if (window.fmTrack) window.fmTrack('template_copied', { page: location.pathname });
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, function () {});
+  });
+</script>
+
+<style>
+  .tpl-hero { padding-top: clamp(40px, 8vw, 88px); }
+  .tpl-hero .lede { max-width: 680px; }
+  .tpl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 18px; margin-top: 32px; }
+  .tpl-card { display: flex; flex-direction: column; gap: 10px; }
+  .tpl-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .tpl-label { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--rust); }
+  .tpl-copy {
+    font: inherit; font-size: 13px; font-weight: 700; cursor: pointer;
+    padding: 6px 12px; border-radius: 999px; border: 1px solid var(--hairline);
+    background: var(--surface); color: var(--text-primary);
+  }
+  .tpl-copy:hover { border-color: var(--rust); color: var(--rust); }
+  .tpl-text { margin: 0; font-size: 16px; line-height: 1.5; color: var(--text-primary); }
+  .tpl-text mark { background: var(--sand); color: var(--text-primary); border-radius: 4px; padding: 0 3px; }
+  .tpl-when, .tpl-related { margin-top: 40px; }
+  .tpl-when h2, .tpl-related h2 { font-size: 22px; margin: 0 0 12px; }
+  .tpl-when ul, .tpl-related ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+  .tpl-related a { color: var(--rust); }
+  .tpl-upsell { margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+  .tpl-upsell p { margin: 0; font-size: 17px; color: var(--text-primary); max-width: 560px; }
+</style>

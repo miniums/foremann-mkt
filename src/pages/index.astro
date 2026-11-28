@@ -16,14 +16,14 @@ const bulletText = (b) => {
 };
 
 // FAQ: ONE list renders both the visible answers and the FAQPage JSON-LD, so the
-// two copies can't drift apart.
+// two copies can't drift apart. `more` adds a link under the visible answer only.
 const faqs = [
   { q: 'Do I keep my current number?', a: "Yes. Keep the number on your truck, website and Google listing. Calls you don't answer forward to Foremann, and calls you pick up work exactly like today." },
   { q: 'Does the AI text clients automatically?', a: 'Only a few messages, and you control each one: the instant text to a caller you missed, the optional after-hours auto-reply (off until you turn it on), and on Pro, the review link and one reminder that go out after you tap "Job done." You can edit or turn off each of them. Every other reply, you review and send.' },
   { q: 'How fast does the text go out?', a: 'Usually within a minute of the missed call. Each caller gets at most one automatic text every 2 hours, so nobody gets spammed.' },
   { q: 'What does the caller see?', a: 'A text with your business name, a short message and your booking link (if you add one). It comes from your Foremann business line, and replies land in the app.' },
   { q: 'How is this different from cheap missed-call text apps?', a: 'Most send one text and stop. Foremann drafts the whole conversation in your voice, chases quotes that go quiet, and shows you what it caught each week.' },
-  { q: 'How is it different from Podium or an answering service?', a: 'Podium is pitched at larger businesses at $400+/month, and answering services often run $200–500/month. Foremann starts at $49 and keeps you in the conversation.' },
+  { q: 'How is it different from Podium or an answering service?', more: { href: '/compare/podium', text: 'See the full Foremann vs Podium comparison' }, a: 'Podium is pitched at larger businesses at $400+/month, and answering services often run $200–500/month. Foremann starts at $49 and keeps you in the conversation.' },
   { q: 'Do I need Jobber or other software?', a: "No. Foremann works on its own, with just your phone and the app. It's built for owner-operators who don't want a full office system." },
   { q: "Why can't the automatic texts start right away?", a: 'US carriers require every business that texts customers to register first. We submit it at signup, and it usually clears within a few days. Calls, voicemail and missed-call alerts work from day one.' },
   { q: "What if I'm not good with technology?", a: 'If you can text, you can use it. The app walks you through forwarding and tests it for you.' },
@@ -56,7 +56,7 @@ const faqs = [
         turns into a job. Keep your number. You just tap send.
       </p>
       <div class="hero-ctas">
-        <a href="https://app.foremann.app/signup?plan=starter" class="btn btn-primary">Get started</a>
+        <a href="https://app.foremann.app/signup?plan=starter" data-track="get_started" class="btn btn-primary">Get started</a>
         <a href="#how" class="btn btn-secondary">See how it works</a>
       </div>
       <StoreLinks />
@@ -222,7 +222,7 @@ const faqs = [
               <li>{bulletText(b)}</li>
             ))}
           </ul>
-          <a href="https://app.foremann.app/signup?plan=starter" class="btn btn-secondary price-cta">Get started</a>
+          <a href="https://app.foremann.app/signup?plan=starter" data-track="get_started" class="btn btn-secondary price-cta">Get started</a>
         </div>
 
         <div class="price-card featured">
@@ -238,7 +238,7 @@ const faqs = [
               <li>{bulletText(b)}</li>
             ))}
           </ul>
-          <a href="https://app.foremann.app/signup?plan=pro" class="btn btn-primary price-cta">Get started</a>
+          <a href="https://app.foremann.app/signup?plan=pro" data-track="get_started" class="btn btn-primary price-cta">Get started</a>
         </div>
 
         {/* HIDDEN FOR LAUNCH — Crew tier ($19/seat/mo add-on to Pro). Restore the card
@@ -292,7 +292,10 @@ const faqs = [
         {faqs.map((f) => (
           <details class="faq-item">
             <summary class="faq-q">{f.q}</summary>
-            <div class="faq-a"><p>{f.a}</p></div>
+            <div class="faq-a">
+              <p>{f.a}</p>
+              {f.more && <p><a href={f.more.href}>{f.more.text}</a></p>}
+            </div>
           </details>
         ))}
       </div>
@@ -315,7 +318,7 @@ const faqs = [
       <h2 class="display">Every missed call is a job for someone else. Catch it.</h2>
       <p class="lede">Keep your number. Set up in 10 minutes. 30-day money-back guarantee.</p>
       <div class="ctas">
-        <a href="https://app.foremann.app/signup?plan=starter" class="btn btn-primary">Get started</a>
+        <a href="https://app.foremann.app/signup?plan=starter" data-track="get_started" class="btn btn-primary">Get started</a>
       </div>
       <StoreLinks align="center" />
     </div>

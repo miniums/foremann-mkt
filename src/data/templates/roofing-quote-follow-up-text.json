@@ -1,0 +1,47 @@
+{
+  "trade": "roofing",
+  "tradeLabel": "Roofing",
+  "type": "quote-follow-up",
+  "typeLabel": "Quote follow-up",
+  "title": "Roofing Quote Follow-Up Text Templates | Foremann",
+  "description": "Copy-and-paste follow-up texts for roofing quotes: day 2 check-in, day 5 nudge, price questions, after a storm and a last check-in.",
+  "h1": "Quote follow-up text templates for roofers",
+  "intro": "Most homeowners get two or three roofing quotes. A friendly follow-up keeps you top of mind while they decide.",
+  "templates": [
+    {
+      "label": "Day 2 check-in",
+      "text": "Hi {Name}, it's {Your name} with {Business}. Just making sure you got the quote for your roof. Any questions I can answer?"
+    },
+    {
+      "label": "Day 5 gentle nudge",
+      "text": "Hi {Name}, checking in on your roof quote. We have openings the week of {date} if you'd like to get on the schedule."
+    },
+    {
+      "label": "Price question",
+      "text": "Hi {Name}, if the quote came in higher than expected, I'm happy to walk through options like {material/financing}. No pressure either way."
+    },
+    {
+      "label": "After a storm",
+      "text": "Hi {Name}, with the storm this week, I wanted to check in on your roof. Your quote is still good through {date}."
+    },
+    {
+      "label": "Last check-in",
+      "text": "Hi {Name}, I'll close out your quote for now so I'm not bugging you. If you want to move ahead later, just reply here."
+    }
+  ],
+  "when": [
+    "2 days after the quote, then 5 days, then a last check-in at about 2 weeks",
+    "Stop after 3 texts with no reply"
+  ],
+  "faqs": [
+    {
+      "q": "How many times should I follow up?",
+      "a": "2–3 times, then stop."
+    },
+    {
+      "q": "Text or call?",
+      "a": "Text first, since people reply when it suits them."
+    }
+  ],
+  "slug": "roofing-quote-follow-up-text"
+}
