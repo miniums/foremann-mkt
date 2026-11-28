@@ -1,0 +1,48 @@
+{
+  "slug": "hvac-review-request-text",
+  "trade": "hvac",
+  "tradeLabel": "HVAC",
+  "type": "review-request",
+  "typeLabel": "Review request",
+  "title": "HVAC Review Request Text Templates | Foremann",
+  "description": "Copy-and-paste texts to ask HVAC customers for a Google review: repairs, installs, tune-ups, reminders and repeat customers.",
+  "h1": "Review request text templates for HVAC",
+  "intro": "When the heat comes back on, your customer is as happy as they'll ever be. That's the moment to ask for a review.",
+  "templates": [
+    {
+      "label": "After a repair",
+      "text": "Hi {Name}, thanks for choosing {Business} today. Glad your {heat/AC} is running again! If you have a minute, a quick review would help us a lot: {review link}"
+    },
+    {
+      "label": "New system install",
+      "text": "Hi {Name}, hope you're enjoying the new {system}. If you're happy with how the install went, would you leave us a short review? {review link}"
+    },
+    {
+      "label": "Tune-up",
+      "text": "Hi {Name}, thanks for keeping up with your maintenance. If our tech did a good job, a quick review would mean a lot: {review link}"
+    },
+    {
+      "label": "Reminder (a few days later)",
+      "text": "Hi {Name}, friendly reminder in case this got buried. A short review really helps a local company like ours: {review link}"
+    },
+    {
+      "label": "Repeat customer",
+      "text": "Hi {Name}, it's {Your name} at {Business}. Thanks for sticking with us. If you've never left a review, we'd be grateful: {review link}"
+    }
+  ],
+  "when": [
+    "The same day the system is running again",
+    "One reminder a few days later, then stop",
+    "Mention the tech by name if they did a great job"
+  ],
+  "faqs": [
+    {
+      "q": "Can I ask for reviews by text?",
+      "a": "Yes, as long as the customer has agreed to get texts from you."
+    },
+    {
+      "q": "Can I only ask my happy customers?",
+      "a": "No. Google doesn't allow asking only happy customers for reviews. Ask everyone, and reply to every review, good or bad."
+    }
+  ]
+}

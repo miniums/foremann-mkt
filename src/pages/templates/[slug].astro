@@ -22,11 +22,13 @@ export function getStaticPaths() {
 const { page } = Astro.props;
 const related = all.filter((p) => p.trade === page.trade && p.slug !== page.slug);
 
-// Upsell is per template type: only the missed-call text goes out automatically;
-// follow-ups are drafts you send.
+// Upsell is per template type: the missed-call text goes out automatically,
+// follow-ups are drafts you send, review requests are Pro.
 const UPSELL = {
   'missed-call': 'Foremann sends the first one automatically and drafts the rest in your voice.',
   'quote-follow-up': 'Foremann nudges you when a quote goes quiet and drafts the check-in in your voice. You tap send.',
+  // Review requests are Pro-only (claims.json prose.review-requests-pro).
+  'review-request': 'On Foremann Pro, tap "Job done" and your customer gets your review link, plus one reminder.',
 };
 
 // Split "Hi {Name}, ..." into text and {placeholder} parts for highlighting.
@@ -60,6 +62,7 @@ const parts = (text: string) => text.split(/(\{[^}]+\})/g).filter(Boolean);
         <ul>{page.when.map((w) => <li>{w}</li>)}</ul>
       </div>
 
+      {/* claim: prose.review-requests-pro */}
       <div class="tpl-upsell card">
         <p>{UPSELL[page.type]}</p>
         <a href="https://app.foremann.app/signup?plan=starter" class="btn btn-primary" data-track="get_started">Get started</a>

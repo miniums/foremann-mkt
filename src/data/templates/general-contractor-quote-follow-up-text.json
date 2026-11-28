@@ -1,0 +1,48 @@
+{
+  "slug": "general-contractor-quote-follow-up-text",
+  "trade": "general-contractor",
+  "tradeLabel": "General contractor",
+  "type": "quote-follow-up",
+  "typeLabel": "Quote follow-up",
+  "title": "General Contractor Quote Follow-Up Text Templates | Foremann",
+  "description": "Copy-and-paste follow-up texts for remodel and repair quotes: scope questions, scheduling, financing, phasing and a last check-in.",
+  "h1": "Quote follow-up text templates for general contractors",
+  "intro": "Big projects take time to decide, and homeowners often compare three bids. A thoughtful follow-up that answers their questions helps you win the job.",
+  "templates": [
+    {
+      "label": "Day 2 check-in",
+      "text": "Hi {Name}, it's {Your name} with {Business}. Just checking you got the estimate for the {project}. Happy to walk through any line item."
+    },
+    {
+      "label": "Comparing bids",
+      "text": "Hi {Name}, if you're comparing bids, I'm happy to explain what's included in ours, like {permits/cleanup/materials}. Just let me know."
+    },
+    {
+      "label": "Schedule",
+      "text": "Hi {Name}, our schedule is booking into {month}. If you want to start before then, I'd need a go-ahead by {date}."
+    },
+    {
+      "label": "Phasing",
+      "text": "Hi {Name}, if the full project is more than you planned, we could split it into phases and start with {phase 1}. No pressure."
+    },
+    {
+      "label": "Last check-in",
+      "text": "Hi {Name}, I'll close out the estimate for now so I'm not bugging you. If you want to move ahead later, just reply here."
+    }
+  ],
+  "when": [
+    "2 days after the estimate, then about a week later, then a last check-in at 2–3 weeks",
+    "Explain what your bid includes; it's often why it's higher",
+    "Stop after 3 texts with no reply"
+  ],
+  "faqs": [
+    {
+      "q": "How many times should I follow up?",
+      "a": "2–3 times, then stop."
+    },
+    {
+      "q": "What if they went with a cheaper bid?",
+      "a": "Thank them and leave the door open. Plenty of homeowners call back when the cheaper bid falls through."
+    }
+  ]
+}

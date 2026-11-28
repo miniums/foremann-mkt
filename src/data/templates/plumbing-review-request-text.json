@@ -1,0 +1,48 @@
+{
+  "slug": "plumbing-review-request-text",
+  "trade": "plumbing",
+  "tradeLabel": "Plumbing",
+  "type": "review-request",
+  "typeLabel": "Review request",
+  "title": "Plumbing Review Request Text Templates | Foremann",
+  "description": "Copy-and-paste texts to ask plumbing customers for a Google review: same-day, repairs, installs, reminders and repeat customers.",
+  "h1": "Review request text templates for plumbers",
+  "intro": "Most people pick a plumber by scrolling Google reviews. The best time to ask is right after you fixed the problem, while they still remember the relief.",
+  "templates": [
+    {
+      "label": "Same day",
+      "text": "Hi {Name}, thanks for having {Business} out today. If you have a minute, a quick Google review would really help us: {review link}"
+    },
+    {
+      "label": "Emergency repair",
+      "text": "Hi {Name}, glad we got that leak stopped. If we earned it, would you mind leaving a short review? It helps neighbors find us: {review link}"
+    },
+    {
+      "label": "Install or replacement",
+      "text": "Hi {Name}, hope the new {water heater/fixture} is working great. If you're happy with the job, a review would mean a lot: {review link}"
+    },
+    {
+      "label": "Reminder (a few days later)",
+      "text": "Hi {Name}, just a friendly reminder in case you missed it. A quick review helps a small shop like ours a lot: {review link} Thanks either way!"
+    },
+    {
+      "label": "Repeat customer",
+      "text": "Hi {Name}, thanks again for calling {Business} back. If you haven't already, we'd be grateful for a review: {review link}"
+    }
+  ],
+  "when": [
+    "The same day you finish the job",
+    "Send one reminder a few days later, then stop",
+    "Include your direct review link so it takes one tap"
+  ],
+  "faqs": [
+    {
+      "q": "Can I ask for reviews by text?",
+      "a": "Yes, as long as the customer has agreed to get texts from you."
+    },
+    {
+      "q": "Can I only ask my happy customers?",
+      "a": "No. Google doesn't allow asking only happy customers for reviews. Ask everyone, and reply to every review, good or bad."
+    }
+  ]
+}

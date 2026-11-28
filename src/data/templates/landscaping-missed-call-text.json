@@ -1,0 +1,48 @@
+{
+  "slug": "landscaping-missed-call-text",
+  "trade": "landscaping",
+  "tradeLabel": "Landscaping",
+  "type": "missed-call",
+  "typeLabel": "Missed-call",
+  "title": "Landscaping Missed Call Text Templates (Copy & Paste) | Foremann",
+  "description": "Copy-and-paste missed-call text templates for landscapers: estimates, seasonal work, maintenance, after hours and repeat customers.",
+  "h1": "Missed-call text templates for landscapers",
+  "intro": "You can't hear the phone over a mower. In spring, people call three landscapers and go with whoever gets back first. A text keeps you in the running.",
+  "templates": [
+    {
+      "label": "Standard",
+      "text": "Hi, this is {Business}. Sorry we missed your call! We're out on a job. What can we help with? Reply here or book an estimate: {link}"
+    },
+    {
+      "label": "Estimate request",
+      "text": "Hi, it's {Business}. Thanks for calling! What's the address, and what are you looking for: mowing, cleanup, planting or a bigger project?"
+    },
+    {
+      "label": "Spring or fall cleanup",
+      "text": "Hi from {Business}! Saw your call. Calling about a {spring/fall} cleanup? Reply with your address and we'll get you a quote."
+    },
+    {
+      "label": "Weekly maintenance",
+      "text": "Hi, it's {Business}. Sorry we missed you. Interested in weekly service? Reply with your address and we'll check our route for your area."
+    },
+    {
+      "label": "After hours",
+      "text": "Thanks for calling {Business}. We're done for the day, but reply with what you need and we'll get back to you tomorrow morning."
+    }
+  ],
+  "when": [
+    "Within a minute of the missed call",
+    "Ask for the address so you can check your route",
+    "Ask what kind of work so you can price it faster"
+  ],
+  "faqs": [
+    {
+      "q": "Can I send these automatically?",
+      "a": "Yes. Foremann sends the first text for you."
+    },
+    {
+      "q": "Do I need permission to text a caller back?",
+      "a": "Replying to someone who just called you is generally treated as a conversation, but check the rules for your situation."
+    }
+  ]
+}

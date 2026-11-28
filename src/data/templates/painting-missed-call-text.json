@@ -1,0 +1,48 @@
+{
+  "slug": "painting-missed-call-text",
+  "trade": "painting",
+  "tradeLabel": "Painting",
+  "type": "missed-call",
+  "typeLabel": "Missed-call",
+  "title": "Painting Missed Call Text Templates (Copy & Paste) | Foremann",
+  "description": "Copy-and-paste missed-call text templates for painters: interior, exterior, estimates, after hours and repeat customers.",
+  "h1": "Missed-call text templates for painters",
+  "intro": "Painters miss calls up on ladders and with brushes in hand. A quick text keeps the homeowner from calling the next painter on the list.",
+  "templates": [
+    {
+      "label": "Standard",
+      "text": "Hi, this is {Business}. Sorry we missed your call! We're on a job right now. What can we help with? Reply here or book an estimate: {link}"
+    },
+    {
+      "label": "Interior",
+      "text": "Hi, it's {Business}. Thanks for calling! Which rooms are you thinking of painting? A few photos help us quote faster."
+    },
+    {
+      "label": "Exterior",
+      "text": "Hi from {Business}! Saw your call. Calling about exterior painting? Reply with your address and we'll set up a time to take a look."
+    },
+    {
+      "label": "Estimate timing",
+      "text": "Hi, it's {Business}. Sorry we missed you. We're booking estimates for {timeframe}. What day works best for you?"
+    },
+    {
+      "label": "After hours",
+      "text": "Thanks for calling {Business}. We're done for the day, but reply with what you're looking for and we'll get back to you first thing tomorrow."
+    }
+  ],
+  "when": [
+    "Within a minute of the missed call",
+    "Ask for photos of the rooms or house",
+    "Ask about timing, since painting is often tied to a move or an event"
+  ],
+  "faqs": [
+    {
+      "q": "Can I send these automatically?",
+      "a": "Yes. Foremann sends the first text for you."
+    },
+    {
+      "q": "Do I need permission to text a caller back?",
+      "a": "Replying to someone who just called you is generally treated as a conversation, but check the rules for your situation."
+    }
+  ]
+}

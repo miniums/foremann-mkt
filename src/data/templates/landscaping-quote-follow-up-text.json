@@ -1,0 +1,48 @@
+{
+  "slug": "landscaping-quote-follow-up-text",
+  "trade": "landscaping",
+  "tradeLabel": "Landscaping",
+  "type": "quote-follow-up",
+  "typeLabel": "Quote follow-up",
+  "title": "Landscaping Quote Follow-Up Text Templates | Foremann",
+  "description": "Copy-and-paste follow-up texts for landscaping quotes: cleanups, weekly service, bigger projects, seasonal timing and a last check-in.",
+  "h1": "Quote follow-up text templates for landscapers",
+  "intro": "Landscaping quotes go quiet because the homeowner is busy, not because they said no. A short, friendly nudge is often all it takes.",
+  "templates": [
+    {
+      "label": "Day 2 check-in",
+      "text": "Hi {Name}, it's {Your name} with {Business}. Just checking you got the quote for the {job}. Any questions?"
+    },
+    {
+      "label": "Route opening",
+      "text": "Hi {Name}, we're adding a stop on your street on {day}s. Want me to add you so your {service} starts next week?"
+    },
+    {
+      "label": "Season timing",
+      "text": "Hi {Name}, checking in on your quote. Our {spring/fall} schedule is filling up. Want me to save you a spot?"
+    },
+    {
+      "label": "Bigger project",
+      "text": "Hi {Name}, following up on the {patio/planting/hardscape} quote. Happy to walk the yard again if you want to adjust anything."
+    },
+    {
+      "label": "Last check-in",
+      "text": "Hi {Name}, I'll close out your quote for now so I'm not bugging you. If you want to get started later, just reply here."
+    }
+  ],
+  "when": [
+    "2 days after the quote, then about 5 days later, then a last check-in at 2 weeks",
+    "Mention a real schedule opening if you have one",
+    "Stop after 3 texts with no reply"
+  ],
+  "faqs": [
+    {
+      "q": "How many times should I follow up?",
+      "a": "2–3 times, then stop."
+    },
+    {
+      "q": "What if they say the price is too high?",
+      "a": "Offer a smaller scope or a different frequency. Every other week often keeps a customer who would say no to weekly."
+    }
+  ]
+}

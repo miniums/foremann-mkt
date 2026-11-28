@@ -1,0 +1,48 @@
+{
+  "slug": "painting-quote-follow-up-text",
+  "trade": "painting",
+  "tradeLabel": "Painting",
+  "type": "quote-follow-up",
+  "typeLabel": "Quote follow-up",
+  "title": "Painting Quote Follow-Up Text Templates | Foremann",
+  "description": "Copy-and-paste follow-up texts for painting quotes: color questions, scheduling, weather windows, price and a last check-in.",
+  "h1": "Quote follow-up text templates for painters",
+  "intro": "Homeowners often stall on a painting quote because they haven't picked colors yet. Offer to help and the job moves forward.",
+  "templates": [
+    {
+      "label": "Day 2 check-in",
+      "text": "Hi {Name}, it's {Your name} with {Business}. Just checking you got the painting quote. Any questions I can answer?"
+    },
+    {
+      "label": "Color help",
+      "text": "Hi {Name}, if picking colors is the hold-up, I'm happy to bring samples by. It's the most common reason jobs stall."
+    },
+    {
+      "label": "Weather window",
+      "text": "Hi {Name}, checking in on your exterior quote. We have a good weather window the week of {date}. Want me to hold it?"
+    },
+    {
+      "label": "Price question",
+      "text": "Hi {Name}, if the quote was more than expected, we could start with {rooms/sides} and do the rest later. No pressure."
+    },
+    {
+      "label": "Last check-in",
+      "text": "Hi {Name}, I'll close out your quote for now so I'm not bugging you. If you want to get started later, just reply here."
+    }
+  ],
+  "when": [
+    "2 days after the quote, then about 5 days later, then a last check-in at 2 weeks",
+    "Offer color help early; it unblocks a lot of jobs",
+    "Stop after 3 texts with no reply"
+  ],
+  "faqs": [
+    {
+      "q": "How many times should I follow up?",
+      "a": "2–3 times, then stop."
+    },
+    {
+      "q": "Text or call?",
+      "a": "Text first, since people reply when it suits them."
+    }
+  ]
+}

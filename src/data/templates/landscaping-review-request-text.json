@@ -1,0 +1,48 @@
+{
+  "slug": "landscaping-review-request-text",
+  "trade": "landscaping",
+  "tradeLabel": "Landscaping",
+  "type": "review-request",
+  "typeLabel": "Review request",
+  "title": "Landscaping Review Request Text Templates | Foremann",
+  "description": "Copy-and-paste texts to ask landscaping customers for a Google review: cleanups, projects, regular service, reminders and photo requests.",
+  "h1": "Review request text templates for landscapers",
+  "intro": "A fresh-looking yard is your best advertising. Ask for a review while it still looks its best, ideally with a photo.",
+  "templates": [
+    {
+      "label": "After a cleanup",
+      "text": "Hi {Name}, thanks for choosing {Business}! Hope the yard looks great. If you have a minute, a quick review would really help us: {review link}"
+    },
+    {
+      "label": "Finished project",
+      "text": "Hi {Name}, your {patio/garden/hardscape} is done! If you love how it turned out, would you leave us a short review? {review link}"
+    },
+    {
+      "label": "Regular service customer",
+      "text": "Hi {Name}, thanks for being a regular with {Business}. If you've never left a review, we'd be grateful: {review link}"
+    },
+    {
+      "label": "Reminder (a few days later)",
+      "text": "Hi {Name}, friendly reminder in case you missed it. A quick review helps a small crew like ours a lot: {review link}"
+    },
+    {
+      "label": "Photo request",
+      "text": "Hi {Name}, if you'd like, add a photo of the yard to your review. Neighbors love seeing real results: {review link}"
+    }
+  ],
+  "when": [
+    "Right after the job, while the yard looks its best",
+    "One reminder a few days later, then stop",
+    "Ask for a photo on projects"
+  ],
+  "faqs": [
+    {
+      "q": "Can I ask for reviews by text?",
+      "a": "Yes, as long as the customer has agreed to get texts from you."
+    },
+    {
+      "q": "Can I only ask my happy customers?",
+      "a": "No. Google doesn't allow asking only happy customers for reviews. Ask everyone, and reply to every review, good or bad."
+    }
+  ]
+}
