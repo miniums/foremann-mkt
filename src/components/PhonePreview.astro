@@ -1,44 +1,73 @@
 ---
+// Demo card: a missed call becomes a booked job. Illustrative only, not a real
+// customer. Every step here must be something the app actually does.
 ---
 <div class="phone" aria-hidden="true">
 
   <!-- Contact header -->
   <div class="phone-header">
-    <div class="phone-avatar">MD</div>
+    <div class="phone-avatar">D</div>
     <div>
-      <div class="phone-name">Mike Delgado</div>
-      <div class="phone-sub">(720) 555-0247 · 4th season</div>
+      <div class="phone-name">Dana</div>
+      <div class="phone-sub">(734) 555-0142</div>
     </div>
   </div>
 
-  <!-- AI context summary -->
-  <div class="ai-summary">
-    <div class="ai-sum-head">
-      <span class="ai-dot"></span>
-      <span class="ai-label">Foremann knows this client</span>
-    </div>
-    <div class="ai-sum-body">Spring cleanup quote ($340) sent 4 days ago. Mike said he'd check with his wife. Hasn't replied since. Good time to follow up.</div>
-  </div>
-
-  <!-- Mid-conversation thread -->
   <div class="bubbles">
-    <div class="bubble bubble-in">Can you also do the back hedges while you're at it?</div>
-    <div class="bubble bubble-out">Yeah, hedge trim included. New total is $340. Sending the quote now.</div>
-    <div class="bubble bubble-in">Perfect. Let me check with my wife and I'll get back to you.</div>
-    <div class="thread-gap">4 days · no reply</div>
+    <div class="thread-gap">Mon 2:14 PM · Missed call</div>
+    <div class="demo-label">22 seconds later, sent by Foremann</div>
+    <div class="bubble bubble-out">Hi, this is Saline Plumbing. Sorry we missed your call! What can we help with? Book here: [link]</div>
+    <div class="bubble bubble-in">Water heater's leaking in the basement. Can someone come out?</div>
+    <div class="demo-label">You, from a draft</div>
+    <div class="bubble bubble-out">Sorry to hear that! I can stop by at 4 to take a look. What's the address?</div>
+    <div class="thread-gap">Wed · Quote sent ($1,450) · no reply in 2 days</div>
   </div>
 
-  <!-- AI proactive follow-up -->
+  <!-- Follow-up nudge -->
   <div class="ai-card">
     <div class="ai-head">
       <span class="ai-dot"></span>
-      <span class="ai-label">Suggested Follow-up</span>
+      <span class="ai-label">Follow up?</span>
     </div>
-    <div class="ai-body">Hey Mike, just checking in on that spring cleanup quote. Happy to lock in a date whenever you're ready.</div>
+    <div class="ai-body">Hi Dana, just checking in on the water heater. I can get you on the schedule Thursday.</div>
     <div class="ai-actions">
       <button type="button" class="ai-btn ai-btn-edit">Edit</button>
       <button type="button" class="ai-btn ai-btn-send">Send</button>
     </div>
   </div>
 
+  <div class="bubbles">
+    <div class="bubble bubble-in">Thursday works.</div>
+    <div class="demo-tag">Booked</div>
+  </div>
+
+  <div class="demo-caption">Missed on Monday. Booked by Wednesday.</div>
 </div>
+
+<style>
+  .demo-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: var(--text-secondary);
+    align-self: flex-end;
+    margin: 4px 0 2px;
+  }
+  .demo-tag {
+    align-self: flex-start;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--bone);
+    background: var(--rust);
+    border-radius: 999px;
+    padding: 3px 10px;
+  }
+  .demo-caption {
+    margin-top: 12px;
+    text-align: center;
+    font-size: 12.5px;
+    color: var(--text-secondary);
+  }
+</style>
