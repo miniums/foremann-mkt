@@ -10,7 +10,7 @@
     "preview": "astro preview",
     "astro": "astro",
     "verify:claims": "node scripts/verify-claims.mjs",
-    "test:claims": "node --test scripts/"
+    "test:claims": "node --test scripts/*.test.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.104.1",
