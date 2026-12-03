@@ -18,7 +18,7 @@ const bulletText = (b) => {
 // FAQ: ONE list renders both the visible answers and the FAQPage JSON-LD, so the
 // two copies can't drift apart. `more` adds a link under the visible answer only.
 const faqs = [
-  { q: 'Do I keep my current number?', a: "Yes. Keep the number on your truck, website and Google listing. All its calls forward to Foremann, so your phone's normal call won't ring. The Foremann app rings instead, and if you don't answer, Foremann takes a voicemail and texts the caller. Calls use your plan's call minutes." },
+  { q: 'Do I keep my current number?', a: "Yes. Keep the number on your truck, website and Google listing. With Forward your number, you pick which calls go to Foremann. Missed calls only (the default): your phone rings first, and calls you don't answer go to Foremann, which takes a voicemail and texts the caller. All calls: the Foremann app rings instead of your phone. Forwarded calls use your plan's call minutes. Carriers differ, and so far we've only confirmed Verizon, so run the test call in the app. On an iPhone, missed calls only needs Live Voicemail turned off." },
   { q: 'Does the AI text clients automatically?', a: 'Only a few messages, and you control each one: the instant text to a caller you missed, the optional after-hours auto-reply (off until you turn it on), and on Pro, the review link and one reminder that go out after you tap "Job done." You can edit or turn off each of them. Every other reply, you review and send.' },
   { q: 'How fast does the text go out?', a: 'Usually within a minute of the missed call. Each caller gets at most one automatic text every 2 hours, so nobody gets spammed.' },
   { q: 'What does the caller see?', a: 'A text with your business name, a short message and your booking link (if you add one). It comes from your Foremann business line, and replies land in the app.' },
@@ -85,8 +85,8 @@ const faqs = [
 
       <div class="steps">
         <div class="step">
-          <h3>Keep your number.</h3>
-          <p>Forward all calls with your phone carrier or provider, and they ring in the Foremann app instead of as normal phone calls. The app walks you through it and runs a test call.</p>
+          <h3>Forward your number.</h3>
+          <p>Forward only the calls you miss, so your phone still rings first, or all calls, so the Foremann app rings instead. The app walks you through it and runs a test call. Carriers differ; only Verizon is confirmed so far.</p>
         </div>
         <div class="step">
           <h3>We text them back.</h3>
@@ -265,7 +265,7 @@ const faqs = [
       <div class="steps">
         <div class="step">
           <h3>Day 1</h3>
-          <p>Download the app, pick your trade, and forward all calls to Foremann. Keep notifications on so you hear the app ring. Calls, voicemail and missed-call alerts work right away.</p>
+          <p>Download the app, pick your trade, and set up forwarding for missed calls or all calls. Once your test call passes, calls, voicemail and missed-call alerts work right away.</p>
         </div>
         <div class="step">
           <h3>Within a few days</h3>
